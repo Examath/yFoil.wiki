@@ -1,6 +1,6 @@
-Firstly, generate your preferred profile on yFoil. With yFoil, set the 'Chord Parameter Name' to the name of the parameter for the chord on inventor, or to a fixed value.
+Firstly, obtain the correct parametric equations either by [finding the appropriate profile here](https://github.com/Examath/yFoil/wiki/What-is-a-NACA-profilehttps://github.com/Examath/yFoil/wiki/What-is-a-NACA-profile) or by [downloading and installing yFoil](https://github.com/Examath/yFoil/wiki/How-to-use-yFoil) to generate your own. With yFoil, set the 'Chord Parameter Name' to the name of the parameter for the chord on inventor, or to a fixed value.
 
-Then on inventor:
+Then on Inventor:
 
 1. Create a new sketch on a cross-sectional plane of choice
 2. Go to Sketch > Line > Equation Curve
