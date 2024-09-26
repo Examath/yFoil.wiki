@@ -1,10 +1,10 @@
-This program is designed to meet a unique challenge – adding NACA airfoils to inventor. The current process of using splines is tedious and not parametric, whilst most other software that can do this is proprietary. Instead, *yFoil* uses curve fitting to generate a pair of simpler equations that closely approximate any given NACA airfoil. These equations can then be copied into inventor.
+This program is designed to meet a unique challenge – adding NACA and other airfoils to inventor. The current process of using splines is tedious and not parametric, whilst most other software that can do this is proprietary. Instead, *yFoil* uses curve fitting to generate a pair of simpler equations that closely approximate any given airfoil. These equations can then be copied into inventor.
 
-A [NACA airfoil](https://github.com/Examath/yFoil/wiki/What-is-a-NACA-profile) is a mathematically determined profile (cross section) of a wing for which experiential aerodynamic properties are available. However, the equations for a non-symmetrical NACA airfoil are much too complex to be used in Autodesk Inventor. Alternative methods of importing NACA airfoils into inventor are slow and tedious.
+A [NACA airfoil](https://github.com/Examath/yFoil/wiki/What-is-a-NACA-profile) is a mathematically determined profile (cross section) of a wing for which experiential aerodynamic properties are available. However, the equations for a non-symmetrical NACA airfoil are much too complex to be used in Autodesk Inventor. Alternative methods of importing airfoils into inventor are slow and tedious.
 In the simplest terms, what this program does is:
 
-1. Generate points for a NACA profile using its complicated equations.
-2. Uses regression to fit a simple power-series function to the NACA points.
+1. Generate points for a NACA profile using its complicated equations, (or import points for a custom profile).
+2. Uses regression to fit a simple power-series function to the points.
 
 This equation (which is a function of y, hence the name _yFoil_) can then be copied into inventor. 
 
