@@ -6,5 +6,5 @@ You may download and use either:
 
 If you have trouble with this, there's no troubleshooting page yet so ...
 
-Once the application is running you may enter the for digit NACA specifier into the textbox on the top-left corner. The equations are updated automatically when you hit `Enter`. 
+Once the application is running you may either: enter the for digit NACA specifier into the textbox on the top-left corner or import points in the *Lednicer* format. The *yFoil* equations are updated automatically when you hit `Enter`. 
 
