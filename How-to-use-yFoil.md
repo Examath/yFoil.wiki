@@ -1,8 +1,10 @@
 You may download and use either:
 
-* [The standalone desktop installer](https://github.com/Examath/yFoil/releases/download/v1.0/YFoilInstaller.exe)
-* [The MATLAB app package](https://github.com/Examath/yFoil/releases/download/v1.0/yFoil.mlappinstall), which requires a licensed version of MATLAB.
-* or download and run the source code.
+* The standalone desktop installer (.exe)
+* The MATLAB app package (.mlappinstall), which requires a licensed version of MATLAB.
+* or download and run the source code on MATLAB.
+
+**[Go to the latest release](https://github.com/Examath/yFoil/releases/latest)**
 
 If you have trouble with this, there's no troubleshooting page yet so ...
 
